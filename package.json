@@ -1,0 +1,24 @@
+{
+  "name": "agent-baba",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+  "dev": "tsx watch src/index.ts",
+  "start": "tsx src/index.ts",
+  "build": "tsc"
+ },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.98.0",
+    "@aws-sdk/client-bedrock-runtime": "^3.1053.0",
+    "@slack/bolt": "^4.7.2",
+    "@types/node": "^25.9.1",
+    "dotenv": "^17.4.2",
+    "node-cron": "^4.2.1",
+    "tsx": "^4.22.3",
+    "typescript": "^6.0.3"
+  }
+}
