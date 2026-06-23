@@ -148,6 +148,15 @@ If you want a general-purpose personal assistant with messaging integrations, sk
 
 ---
 
+
+## 👤 Author
+
+Suneel Baba (@falsePositiveGuru)
+Security Operations · Threat Detection · Incident Response
+
 ## License
 
 MIT
+
+
+*Built with ❤️ for the SOC community · Star ⭐ the repo if you find it useful!*
